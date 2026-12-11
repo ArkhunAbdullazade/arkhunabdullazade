@@ -23,7 +23,7 @@ Software engineering · Backend & Cloud · Applied AI
 
 I like projects that pull me into unfamiliar territory, especially where software meets another field.
 
-- Contributing to **OpenMedSeg**, a medical image segmentation research project with Stanford Medicine and the Hasso Plattner Institute, where besides contributing to the method itself, I built the annotation platform below.
+- Contributing to **REFORM**, a medical image segmentation research project with Stanford Medicine and the Hasso Plattner Institute, where besides contributing to the method itself, I built the annotation platform below.
 - Co-founding **Deviny**, a fitness platform launching on iOS and Android in early 2027.
 
 Outside programming I read everything from Russian classics to fantasy, listen to just about any genre, and write a bit of fiction. Game dev and interactive storytelling are the fields I want to explore next the most.
@@ -35,7 +35,7 @@ Outside programming I read everything from Russian classics to fantasy, listen t
 ### 🩺 [CliniMark](https://github.com/ArkhunAbdullazade/CliniMark)
 <sub>MEDICAL AI RESEARCH · FULL-STACK DEVELOPMENT</sub>
 
-A medical image annotation platform I built for OpenMedSeg, used to collect the annotations for evaluating the model.
+A medical image annotation platform I built for REFORM, used to collect the annotations for evaluating the model, which later became a separate paper that is currently work.
 
 Role-based workflows for medical students and professionals, with visual annotation, clinical-term highlighting, filtered image assignment, timing capture, and image locking for controlled studies.
 
