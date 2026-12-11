@@ -23,7 +23,7 @@ Software engineering · Backend & Cloud · Applied AI
 
 I like projects that pull me into unfamiliar territory, especially where software meets another field.
 
-- Contributing to **REFORM**, a medical image segmentation research project with Stanford Medicine and the Hasso Plattner Institute, where besides contributing to the method itself, I built the annotation platform below.
+- Second author of **REFORM**, a medical AI research project with researchers at Stanford University, the Hasso Plattner Institute and Mount Sinai.
 - Co-founding **Deviny**, a fitness platform launching on iOS and Android in early 2027.
 
 Outside programming I read everything from Russian classics to fantasy, listen to just about any genre, and write a bit of fiction. Game dev and interactive storytelling are the fields I want to explore next the most.
@@ -32,10 +32,23 @@ Outside programming I read everything from Russian classics to fantasy, listen t
 
 ## Selected Projects
 
+### 🔬 [REFORM](https://github.com/REFORM-segment/REFORM)
+<sub>MEDICAL AI RESEARCH · COMPUTER VISION · SECOND AUTHOR</sub>
+
+A text-guided medical image segmentation framework that identifies findings described in natural language without modifying the underlying vision–language models. It combines predictions from overlapping image regions, weighting them by their estimated reliability.
+
+I contributed to the development of the method and am the second author of the preprint. We evaluated the framework on 3,648 images across 14 datasets and four medical imaging modalities.
+
+**Stack:** `Python` `PyTorch` `Docker`
+
+🌐 **[Project website →](https://reform-segment.github.io/REFORM/)** · 📄 **[Preprint soon on arxiv →](https://github.com/REFORM-segment/REFORM/blob/main/REFORM-paper.pdf)** 
+
+<br>
+
 ### 🩺 [CliniMark](https://github.com/ArkhunAbdullazade/CliniMark)
 <sub>MEDICAL AI RESEARCH · FULL-STACK DEVELOPMENT</sub>
 
-A medical image annotation platform I built for REFORM, used to collect the annotations for evaluating the model, which later became a separate paper that is currently work.
+A medical image annotation platform I built to collect annotations for evaluating REFORM. It has since developed into a standalone research project, with a separate paper in progress.
 
 Role-based workflows for medical students and professionals, with visual annotation, clinical-term highlighting, filtered image assignment, timing capture, and image locking for controlled studies.
 
@@ -59,15 +72,6 @@ I led the team and worked mainly on user profiles, social relationships, real-ti
 **Stack:** `.NET 8` `MongoDB` `SignalR` `RabbitMQ` `Azure`
 
 📹 **[Feature demonstrations →](https://github.com/Spotibuds)**
-
-<br>
-
-### 📖 [MangaFlex](https://github.com/ArkhunAbdullazade/MangaFlex)
-<sub>FULL-STACK DEVELOPMENT · TEAM LEAD</sub>
-
-A manga and comics platform built on the MangaDex API, with title discovery, chapter reading, reading history, communities, authentication and real-time chat. I led a team of three.
-
-**Stack:** `ASP.NET Core MVC` `PostgreSQL` `MediatR` `xUnit`
 
 <br>
 
