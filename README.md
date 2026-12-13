@@ -32,6 +32,19 @@ Outside programming I read everything from Russian classics to fantasy, listen t
 
 ## Selected Projects
 
+### 🩺 [CliniMark](https://github.com/ArkhunAbdullazade/CliniMark)
+<sub>AI RESEARCH · FULL-STACK DEVELOPMENT</sub>
+
+A medical image annotation platform I built to collect annotations for evaluating REFORM. It has since developed into a standalone research project, with a separate paper in progress.
+
+Role-based workflows for medical students and professionals, with visual annotation, clinical-term highlighting, filtered image assignment, timing capture, and image locking for controlled studies.
+
+**Stack:** `.NET 8` `ASP.NET Core MVC` `PostgreSQL` `Docker`
+
+📹 **[Screenshots & video walkthrough →](https://github.com/ArkhunAbdullazade/CliniMark)**
+
+<br>
+
 ### 🔬 [REFORM](https://github.com/REFORM-segment/REFORM)
 <sub>MEDICAL AI RESEARCH · COMPUTER VISION · SECOND AUTHOR</sub>
 
@@ -42,23 +55,6 @@ I contributed to the development of the method and am the second author of the p
 **Stack:** `Python` `PyTorch` `Docker`
 
 🌐 **[Project website →](https://reform-segment.github.io/REFORM/)** · 📄 **[Preprint soon on arxiv →](https://github.com/REFORM-segment/REFORM/blob/main/REFORM-paper.pdf)** 
-
-<br>
-
-### 🩺 [CliniMark](https://github.com/ArkhunAbdullazade/CliniMark)
-<sub>MEDICAL AI RESEARCH · FULL-STACK DEVELOPMENT</sub>
-
-A medical image annotation platform I built to collect annotations for evaluating REFORM. It has since developed into a standalone research project, with a separate paper in progress.
-
-Role-based workflows for medical students and professionals, with visual annotation, clinical-term highlighting, filtered image assignment, timing capture, and image locking for controlled studies.
-
-**Stack:** `.NET 8` `ASP.NET Core MVC` `PostgreSQL` `Docker`
-
-📹 **[Screenshots & video walkthrough →](https://github.com/ArkhunAbdullazade/CliniMark)**
-
-<!--
-📄 **[Research Preprint →]([LINK])**
--->
 
 <br>
 
