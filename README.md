@@ -54,7 +54,7 @@ I contributed to the development of the method and am the second author of the p
 
 **Stack:** `Python` `PyTorch` `Docker`
 
-🌐 **[Project website →](https://reform-segment.github.io/REFORM/)** · 📄 **[Preprint soon on arxiv →](https://github.com/REFORM-segment/REFORM/blob/main/REFORM-paper.pdf)** 
+🌐 **[Project website →](https://reform-segment.github.io/REFORM/)** · 📄 **[Preprint →](http://arxiv.org/abs/2612.19192)** 
 
 <br>
 
